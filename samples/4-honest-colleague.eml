@@ -1,0 +1,11 @@
+Authentication-Results: mx.citybooks.example; spf=pass; dkim=pass; dmarc=pass
+From: Ali Khan <ali@citybooks.example>
+To: sara@citybooks.example
+Subject: Meeting on Monday
+Date: Sat, 26 Dec 2026 09:00:00 +0500
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Hi Sara, can we meet on Monday at 10? The plan is at https://docs.citybooks.e=
+xample/plan . Ali

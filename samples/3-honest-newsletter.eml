@@ -1,0 +1,24 @@
+Authentication-Results: mx.citybooks.example; spf=pass; dkim=pass; dmarc=pass
+From: Book News <news@booknews.example>
+To: sara@citybooks.example
+Subject: Ten new books for January
+Date: Sat, 26 Dec 2026 09:00:00 +0500
+Reply-To: team@booknews-mail.example
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="sample-boundary"
+
+--sample-boundary
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Read the list on our site.
+
+--sample-boundary
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<p>Read the list on <a href=3D"https://www.booknews.example/january">our site=
+</a>.</p>
+
+--sample-boundary--

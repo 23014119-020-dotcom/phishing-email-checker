@@ -1,0 +1,25 @@
+Authentication-Results:
+ mx.citybooks.example; spf=softfail; dkim=none; dmarc=fail
+From: Accounts <accounts@supplier.example>
+To: sara@citybooks.example
+Subject: Invoice 4471
+Date: Sat, 26 Dec 2026 09:00:00 +0500
+Reply-To: accounts@paynow.example
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="sample-boundary"
+
+--sample-boundary
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+Please pay the attached invoice today.
+
+--sample-boundary
+Content-Type: application/octet-stream
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="invoice-4471.pdf.exe"
+MIME-Version: 1.0
+
+VGhpcyBpcyBoYXJtbGVzcyBzYW1wbGUgdGV4dCwgbm90IGEgcHJvZ3JhbS4K
+
+--sample-boundary--
